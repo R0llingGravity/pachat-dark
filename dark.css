@@ -1,0 +1,561 @@
+/* Pachat Custom Dark Theme (hand-tuned overrides on top of dynamic CSS token mapping)
+ * Location: ~/.pachat-dark/dark.css
+ * Edit freely and press Cmd+R in Pachat Dark to reload immediately!
+ */
+
+:root {
+  color-scheme: dark;
+  --ink: #eceef2 !important;
+  --ink-2: #a0a4b0 !important;
+  --ink-3: #767a87 !important;
+  --paper: #17181c !important;
+  --panel: #1f2128 !important;
+  --soft: #22242b !important;
+  --line: rgba(255, 255, 255, 0.09) !important;
+  --accent-new: #5b93ff !important;
+  --danger: #ff6b6b !important;
+}
+
+html,
+body {
+  background-color: #111214 !important;
+  color: #eceef2 !important;
+  color-scheme: dark;
+}
+
+/* 3-column desktop hierarchy: Agent Rail -> Conversation List -> Chat Canvas */
+.dk .app-win.chats,
+.app-win,
+.app-win.chats {
+  background: #111214 !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Leftmost Agent Rail: subtle warm-violet dark ambient gradient */
+.dk .ag-rail,
+.ag-rail {
+  background: linear-gradient(180deg, #1b171d 0%, #181620 42%, #141621 100%) !important;
+  border-right-color: rgba(255, 255, 255, 0.07) !important;
+}
+
+/* Middle Conversation List */
+.dk .convs,
+.convs {
+  background: #15161a !important;
+  border-right-color: rgba(255, 255, 255, 0.07) !important;
+}
+
+.dk .conv-head,
+.conv-head {
+  background: #15161a !important;
+}
+
+/* Conversation Segmented Tabs */
+.conv-tabs {
+  background: rgba(255, 255, 255, 0.07) !important;
+}
+
+.dk .conv-tabs:before,
+.conv-tabs button.on {
+  background: #2a2c35 !important;
+  color: #f2f4f8 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* Conversation rows & Pinned section */
+.conv:hover {
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.conv.on {
+  background: rgba(255, 255, 255, 0.09) !important;
+}
+
+.conv-list > li.pin {
+  background: #1d1b29 !important;
+}
+
+.conv-list > li.pin .conv:hover,
+.conv-list > li.pin .conv.ctx-on:not(.on) {
+  background: rgba(167, 139, 250, 0.09) !important;
+}
+
+.conv-list > li.pin .conv.on {
+  background: #28243b !important;
+}
+
+.conv-new {
+  color: #eceef2 !important;
+  border-color: rgba(255, 255, 255, 0.28) !important;
+}
+
+.conv-new:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.42) !important;
+}
+
+/* Right Chat Canvas */
+.chat,
+.pane {
+  background: #111214;
+}
+
+/* Message Bubbles */
+.bub {
+  background: #1d1f26 !important;
+  color: #eceef2 !important;
+}
+
+.bub2 {
+  background: #1b1d24 !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35) !important;
+}
+
+.msg.msg-me .bub {
+  background: #272c3a !important;
+  color: #f1f3f8 !important;
+}
+
+.bub.bub-human,
+.msg.msg-me .bub.bub-human {
+  background: #1b2e28 !important;
+  color: #eaf6f1 !important;
+}
+
+.msg.msg-me .tld-card {
+  background: #202430 !important;
+}
+
+.tld-tag {
+  background: linear-gradient(120deg, #3a2a26, #2d2640, #233044) !important;
+  color: #eef0f6 !important;
+}
+
+/* Markdown inside messages */
+.md-code {
+  background: rgba(255, 255, 255, 0.09) !important;
+  color: #e6ebf5 !important;
+}
+
+.md-pre {
+  background: #0c0d10 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e2e6ef !important;
+}
+
+.md-a {
+  color: #7aa7ff !important;
+}
+
+.md-quote {
+  color: #a8acb8 !important;
+  border-left-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+.md-hr {
+  border-top-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.md-tw {
+  background: #14161b !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.md-table th {
+  background: rgba(255, 255, 255, 0.06) !important;
+}
+
+.md-table th,
+.md-table td {
+  border-color: rgba(255, 255, 255, 0.09) !important;
+}
+
+/* Composer / Input Box */
+.composer {
+  background: #1a1c22 !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.composer:focus-within {
+  border-color: rgba(255, 255, 255, 0.34) !important;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.06) !important;
+}
+
+.composer textarea {
+  color: #eceef2 !important;
+  caret-color: #eceef2 !important;
+}
+
+.composer .c-field textarea {
+  color: transparent !important;
+  caret-color: #eceef2 !important;
+}
+
+.composer textarea::placeholder {
+  color: #6f7482 !important;
+}
+
+.composer.drag {
+  background: #162621 !important;
+  border-color: #34d399 !important;
+}
+
+/* Special pastel banners & trays turned sleek dark */
+.rt,
+.nps {
+  background: linear-gradient(100deg, #231d21 0%, #1f1c29 52%, #19202d 100%) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  color: #e4e6ee !important;
+}
+
+.cb-tray {
+  background: linear-gradient(120deg, #1d1b2c 0%, #211c29 48%, #251d1e 100%) !important;
+  border-color: rgba(167, 139, 250, 0.22) !important;
+}
+
+.src-shell {
+  background: linear-gradient(165deg, #1c1e25 0%, #1c1a24 60%, #211c1e 100%) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.src-cheer,
+.sg-ban {
+  background: linear-gradient(135deg, #2b2122 0%, #251d2b 48%, #1b2233 100%) !important;
+}
+
+.fd-opt.on {
+  background: linear-gradient(135deg, #1a2e26, #241f35) !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+.emo-del-wrap {
+  background: radial-gradient(farthest-side at 100% 100%, #1c1e25 64%, rgba(28, 30, 37, 0)) !important;
+}
+
+/* Modals, Popovers, Menus */
+.pcm,
+.am-menu,
+.pd,
+.wd,
+.rr-pop {
+  background: #1d1f26 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.6), 0 4px 16px rgba(0, 0, 0, 0.35) !important;
+}
+
+.pm-scrim,
+.wd-scrim {
+  background: rgba(5, 6, 10, 0.68) !important;
+}
+
+/* Sign-in / Landing dark surface polish */
+.lp-page {
+  background:
+    radial-gradient(60% 50% at 0 10%, rgba(120, 70, 55, 0.22) 0%, transparent 70%),
+    radial-gradient(60% 50% at 100% 20%, rgba(75, 105, 180, 0.22) 0%, transparent 70%),
+    #111214 !important;
+}
+
+.pm-ghint {
+  background: linear-gradient(90deg, #1b2233, #221d33) !important;
+  color: #dce0ec !important;
+}
+
+.pm-ghint b,
+.pm-ghint a {
+  color: #f2f4fa !important;
+}
+
+/* Skeleton shimmers */
+.skel,
+.say-wait {
+  background: linear-gradient(90deg, #22242c 25%, #2b2e38 50%, #22242c 75%) 0 0 / 200% 100% !important;
+}
+
+.pc-sk {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.08) 25%, rgba(255, 255, 255, 0.03) 50%, rgba(255, 255, 255, 0.08) 75%) 0 0 / 200% 100% !important;
+}
+
+/* Thinking indicator */
+.msgs .list li.thinking .th-t b {
+  color: #eceef2 !important;
+}
+
+.msgs .list li.thinking .th-dots i {
+  background: #9ca1b0 !important;
+}
+
+/* Scrollbar polish */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* Explicitly protect ALL images, avatars, emojis, and media from any accidental filtering */
+img,
+video,
+canvas,
+.ag-av,
+.conv-av,
+.msg-av,
+.me-av {
+  filter: none !important;
+}
+
+/* Remove white background from multiply-designed illustrations via SVG chroma-key filter */
+.ng-top,
+.fi-top,
+.cb-top {
+  background: linear-gradient(180deg, #21222b 0%, #1d1f26 100%) !important;
+}
+
+:is(.am-art, .ng-art, .cf-art, .ig-art, .ip-art, .cb-art) {
+  mix-blend-mode: normal !important;
+  filter: url(#pachat-unwhite) drop-shadow(0 8px 18px rgba(0, 0, 0, 0.35)) !important;
+}
+
+/* Modal close button on top of spotlight */
+.dlg-x.ng-x {
+  background: rgba(23, 24, 28, 0.72) !important;
+  color: #eceef2 !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  backdrop-filter: blur(8px);
+}
+
+.dlg-x.ng-x:hover {
+  background: rgba(42, 45, 54, 0.9) !important;
+}
+
+/* Cohesive dark modal inputs (New Group / Edit Group) */
+.ng-name,
+.ng-topic,
+.cg-name,
+.cg-topic {
+  background: #14151a !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.12) !important;
+  color: #eceef2 !important;
+  box-shadow: none !important;
+}
+
+.ng-name:focus,
+.ng-topic:focus,
+.cg-name:focus,
+.cg-topic:focus {
+  background: #111216 !important;
+  border-color: rgba(255, 255, 255, 0.36) !important;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Member chips, owner badge & selected checkmarks */
+.ng-chip {
+  background: #23252e !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  color: #eceef2 !important;
+}
+
+button.ng-chip.off {
+  background: transparent !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  color: #7e8392 !important;
+}
+
+.ng-owner {
+  background: rgba(122, 167, 255, 0.18) !important;
+  color: #a7c5ff !important;
+}
+
+.ng-tick {
+  border-color: rgba(255, 255, 255, 0.3) !important;
+  color: transparent !important;
+}
+
+.ng-tick.on {
+  background: #eceef2 !important;
+  border-color: #eceef2 !important;
+  color: #111214 !important;
+}
+
+/* Toggle switches (keep crisp light knob + clear blue active track) */
+.mp-sw {
+  background: rgba(255, 255, 255, 0.18) !important;
+}
+
+.mp-sw:after {
+  background: #f2f4f8 !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45) !important;
+}
+
+.mp-switch[aria-checked="true"] .mp-sw,
+.ng-public[aria-checked="true"] .mp-sw {
+  background: #5b93ff !important;
+}
+
+/* Disabled primary CTA buttons across all modals */
+.ng-cta:disabled,
+.cg-cta:disabled,
+.pd-b .pd-btn.pri:disabled,
+.fl-go:disabled,
+.fd-send:disabled,
+.pc-main:disabled,
+.cn-foot .btn:disabled,
+.sp-go:disabled,
+.nc-post:disabled {
+  background: #2a2d36 !important;
+  color: #6b7080 !important;
+  border-color: transparent !important;
+}
+
+/* Right-side Chat Info Drawer (.mem-panel) & other light-gradient cards */
+.mem-panel {
+  background: #16171c !important;
+  border-left-color: rgba(255, 255, 255, 0.08) !important;
+  box-shadow: -12px 0 36px rgba(0, 0, 0, 0.48) !important;
+}
+
+.ap-card {
+  background: linear-gradient(#1f2128, #1a1c22) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.wd-opt.on,
+.cb-info {
+  background: linear-gradient(100deg, #241e26 0%, #221e30 55%, #1c2231 100%) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+.dk-ask {
+  background: linear-gradient(#241d24 0%, #201c28 32%, #1a1c22 70%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+}
+
+.dk-ask-art,
+.dk-gd-sh .ic {
+  background: linear-gradient(#292630, #231f28) !important;
+}
+
+.am-ic-own {
+  background: linear-gradient(135deg, #35212d 0%, #26223a 100%) !important;
+}
+
+.am-ic-other {
+  background: linear-gradient(135deg, #332a1d 0%, #1d2f25 100%) !important;
+}
+
+/* Speed / Check-in picker modal (.sp-*) & status pills (.st-tag) */
+.sp-tier {
+  background: #1a1c23 !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+.sp-tier:hover:not(.off):not(.on) {
+  border-color: rgba(255, 255, 255, 0.24) !important;
+}
+
+.sp-tier.on {
+  background: #232734 !important;
+  border: 2px solid #eceef2 !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.32) !important;
+}
+
+.sp-tier.off {
+  background: #15171c !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+.sp-radio {
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.28) !important;
+}
+
+.sp-tier.on .sp-radio {
+  background: #171920 !important;
+  box-shadow: inset 0 0 0 7.5px #eceef2 !important;
+}
+
+.sp-seg {
+  background: #14161c !important;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sp-seg button.on {
+  background: #323746 !important;
+  color: #f5f7fc !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(255, 255, 255, 0.14) !important;
+}
+
+.sp-go:hover:not(:disabled),
+.sp-go:focus-visible {
+  background: #ffffff !important;
+  color: #111214 !important;
+}
+
+.st-tag.st-checkin {
+  background: #332914 !important;
+  color: #f5c451 !important;
+}
+
+.st-tag.st-oncall {
+  background: #162e20 !important;
+  color: #6ee7a0 !important;
+}
+
+/* Sidebar Agent Status Card (.pc-status) & "Make it faster" button (.pc-st-go) */
+.pc-status {
+  --st-bg: #1e2028 !important;
+  --st-ink: #c6cad6 !important;
+  background: var(--st-bg) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.pc-status.st-checkin {
+  --st-bg: #262015 !important;
+  --st-ink: #f0c05a !important;
+  border: 1px solid rgba(240, 192, 90, 0.22);
+}
+
+.pc-status.st-oncall {
+  --st-bg: #16261d !important;
+  --st-ink: #6ee7a0 !important;
+  border: 1px solid rgba(110, 231, 160, 0.2);
+}
+
+.pc-st-n {
+  background: rgba(0, 0, 0, 0.28) !important;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.pc-st-go {
+  background: rgba(255, 255, 255, 0.11) !important;
+  color: #f2f4f8 !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+}
+
+.pc-st-go:hover,
+.pc-st-go:focus-visible {
+  background: rgba(255, 255, 255, 0.18) !important;
+  color: #ffffff !important;
+}
+
+.pc-st-go.fix {
+  background: #c9372c !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+}
+
+.pc-st-go.fix:hover,
+.pc-st-go.fix:focus-visible {
+  background: #b3261e !important;
+}
