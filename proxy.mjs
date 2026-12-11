@@ -382,7 +382,7 @@ function transformRule(selector, body) {
       const mapped = d.val
         .replace(/(inset\s+0\s+0\s+0\s+[^,]+?\s+)(?:#141414|#000(?:000)?)\b/gi, "$1#eceef2")
         .replace(/(inset\s+0\s+0\s+0\s+[^,]+?\s+)(?:#c7c7cc|#d2d2d7|#0000002[0-9a-f]|#0000001[0-9a-f]|#0000000[0-9a-f])\b/gi, "$1rgba(255,255,255,0.24)")
-        .replace(/(0\s+0\s+0\s+[^,]+?\s+)(?:#fff(?:fff)?)\b/gi, "$1#17181c");
+        .replace(/(0\s+0\s+0\s+[^,]+?\s+)(?:#fff(?:fff)?(?:[0-9a-f]{2})?)\b/gi, "$1#17181c");
       return `${d.prop}:${mapped}`;
     }
     if (
@@ -539,7 +539,7 @@ function decompress(buf, encoding) {
 }
 
 const BOOT_VER = Date.now().toString(36);
-const UNWHITE_SCRIPT = `<script>(function(){if(document.getElementById("pachat-dark-svg"))return;var s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.id="pachat-dark-svg";s.setAttribute("aria-hidden","true");s.style.cssText="position:fixed;width:0;height:0;pointer-events:none";s.innerHTML='<defs><filter id="pachat-unwhite" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -10 -10 -10 0 29.4"/></filter></defs>';document.documentElement.appendChild(s);})();</script>`;
+const UNWHITE_SCRIPT = `<script>(function(){if(document.getElementById("pachat-dark-svg"))return;var s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.id="pachat-dark-svg";s.setAttribute("aria-hidden","true");s.style.cssText="position:fixed;width:0;height:0;pointer-events:none";s.innerHTML='<defs><filter id="pachat-unwhite" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -10 -10 -10 28.5 0"/></filter></defs>';document.documentElement.appendChild(s);})();</script>`;
 const INJECT_HEAD = `<meta name="color-scheme" content="dark"><style id="pachat-dark-boot">html,body{background:#111214!important;color:#eceef2;color-scheme:dark}</style><link rel="stylesheet" href="/__pachat_dark.css?v=${BOOT_VER}">${UNWHITE_SCRIPT}`;
 
 function transformHtml(html) {

@@ -4,6 +4,12 @@
 
 [English](#english) · [中文说明](#中文说明)
 
+## Preview / 效果预览
+
+| Chat View / 聊天主界面 | Group Chat & Info Drawer / 多 Agent 群聊与群信息抽屉 |
+| :---: | :---: |
+| ![Pachat Dark Chat View](assets/preview-chat.jpg) | ![Pachat Dark Group Chat & Drawer](assets/preview-group-drawer.jpg) |
+
 ---
 
 <a id="english"></a>

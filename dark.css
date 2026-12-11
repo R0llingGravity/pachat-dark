@@ -559,3 +559,8 @@ button.ng-chip.off {
 .pc-st-go.fix:focus-visible {
   background: #b3261e !important;
 }
+
+/* Left agent rail status pill cutout ring */
+.ag-st {
+  box-shadow: 0 0 0 1.5px #181620 !important;
+}
